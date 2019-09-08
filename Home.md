@@ -8,4 +8,10 @@ Firstly, you need to install Freecad 0.18 or newer. You can either download it f
 
 `sudo apt install freecad`
 
-`pip install numpy`
+ehtecoptics requires numpy to work. You can install it with the package manager, for example
+
+`sudo apt install python-numpy`
+
+or using pip:
+
+`python3 -m pip install numpy`
